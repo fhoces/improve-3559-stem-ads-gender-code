@@ -1,0 +1,11 @@
+switch	default	other options	place in the paper	why the default
+measure_for_gap	impressions	reach	Table 2 (p. 13) is impressions; p. 3 sentence; p. 15 makes reach the main measure for later sections	the sentence of p. 3 rests on Table 2; reach printed beside it as a second line
+gap_base	men_over_women	women_below_men	p. 3: "shown to over 20% more men than women"	(men - women) / women is the plain reading; both bases printed
+unknown_gender	drop	none	Tables 2 and 3 show men and women only	the paper never mentions an unknown group
+fill_missing_cells	false	true (zero rows, 2292 cells)	Table 3: N = 2291 against 191 x 12 = 2292	keeps rows as exported; an absent cell gives 2291
+robust_se	HC1	HC0, HC2, HC3	Table 3 note: "Robust standard errors"	Stata's robust; software not named
+reach_over_days	error	sum	Table 1 at group-country level; p. 17 "segment-day"	reach cannot be added across days
+country_pattern	^STEM careers - (.+)$	any pattern	p. 10: one campaign per country	the campaign naming of the authors is not printed; set it to theirs
+reach_zero_cells	frequency_columns_only	all_columns (one sample: cells with reach above 0 in all six columns)	Table 1 minimum frequency 1 and minimum impressions and reach 0; Table 3 N 2291 in all six columns	frequency (impressions / reach) is undefined where reach is 0; added as a switch at the second check: the two settings agree whenever the data have no cell with reach 0, and 'all_columns' gives one N in every column as printed
+omitted groups	men and 65+	none	Table 3 note	stated in the paper
+country effects	one dummy per country	none	Equation 1, alpha_k	stated in the paper

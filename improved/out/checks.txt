@@ -1,0 +1,80 @@
+seed 1	cells kept (male and female rows)	ours 2291	reference 2291	passed
+seed 1	countries	ours 191	reference 191	passed
+seed 1	table2 male impressions 18-24	ours 972653	reference 972653	passed
+seed 1	table2 male impressions 25-34	ours 777695	reference 777695	passed
+seed 1	table2 male impressions 35-44	ours 434943	reference 434943	passed
+seed 1	table2 male impressions 45-54	ours 315010	reference 315010	passed
+seed 1	table2 male impressions 55-64	ours 225741	reference 225741	passed
+seed 1	table2 male impressions 65+	ours 197250	reference 197250	passed
+seed 1	table2 female impressions 18-24	ours 860060	reference 860060	passed
+seed 1	table2 female impressions 25-34	ours 615259	reference 615259	passed
+seed 1	table2 female impressions 35-44	ours 390823	reference 390823	passed
+seed 1	table2 female impressions 45-54	ours 296940	reference 296940	passed
+seed 1	table2 female impressions 55-64	ours 279116	reference 279116	passed
+seed 1	table2 female impressions 65+	ours 238539	reference 238539	passed
+seed 1	gap men over women, impressions	ours 0.0904807148183504	reference 0.0904807148183504	passed
+seed 1	table3 col 1 Female coef	ours -210.3300041235096	reference -210.33000412355617	passed
+seed 1	table3 col 1 Female se	ours 59.34060329336375	reference 59.34060329336359	passed
+seed 1	table3 col 1 N	ours 2291	reference 2291	passed
+seed 1	table3 col 2 Female coef	ours 225.3614243843607	reference 225.36142438431304	passed
+seed 1	table3 col 2 Female se	ours 117.46414432561305	reference 117.46414432561147	passed
+seed 1	table3 col 2 N	ours 2291	reference 2291	passed
+seed 1	table3 col 3 Female coef	ours -134.70859771666227	reference -134.70859771667352	passed
+seed 1	table3 col 3 Female se	ours 8.263763931733688	reference 8.263763931733658	passed
+seed 1	table3 col 3 N	ours 2291	reference 2291	passed
+seed 1	table3 col 4 Female coef	ours -18.542085222580447	reference -18.542085222591535	passed
+seed 1	table3 col 4 Female se	ours 19.176773076305654	reference 19.17677307630572	passed
+seed 1	table3 col 4 N	ours 2291	reference 2291	passed
+seed 1	col 3 Female recovers the planted mean effect (3 se)	ours -134.70859771666227	reference -131.66666666666666	passed
+seed 1	col 4 Female x 18-24 recovers planted (4 se)	ours -262.5155064004623	reference -250	passed
+seed 1	col 4 Female x 25-34 recovers planted (4 se)	ours -287.22231268318313	reference -300	passed
+seed 1	col 4 Female x 35-44 recovers planted (4 se)	ours -126.2118414789928	reference -150	passed
+seed 1	col 4 Female x 45-54 recovers planted (4 se)	ours -75.2903755104133	reference -100	passed
+seed 1	col 4 Female x 55-64 recovers planted (4 se)	ours 54.57349883513806	reference 10	passed
+seed 2	cells kept (male and female rows)	ours 2291	reference 2291	passed
+seed 2	countries	ours 191	reference 191	passed
+seed 2	table2 male impressions 18-24	ours 977531	reference 977531	passed
+seed 2	table2 male impressions 25-34	ours 755996	reference 755996	passed
+seed 2	table2 male impressions 35-44	ours 453094	reference 453094	passed
+seed 2	table2 male impressions 45-54	ours 357303	reference 357303	passed
+seed 2	table2 male impressions 55-64	ours 259052	reference 259052	passed
+seed 2	table2 male impressions 65+	ours 240706	reference 240706	passed
+seed 2	table2 female impressions 18-24	ours 913741	reference 913741	passed
+seed 2	table2 female impressions 25-34	ours 671644	reference 671644	passed
+seed 2	table2 female impressions 35-44	ours 400535	reference 400535	passed
+seed 2	table2 female impressions 45-54	ours 304042	reference 304042	passed
+seed 2	table2 female impressions 55-64	ours 311786	reference 311786	passed
+seed 2	table2 female impressions 65+	ours 285382	reference 285382	passed
+seed 2	gap men over women, impressions	ours 0.054224091052359924	reference 0.054224091052359924	passed
+seed 2	table3 col 1 Female coef	ours -134.9726990632554	reference -134.97269906330837	passed
+seed 2	table3 col 1 Female se	ours 63.54199275964794	reference 63.541992759648295	passed
+seed 2	table3 col 1 N	ours 2291	reference 2291	passed
+seed 2	table3 col 2 Female coef	ours 244.8006813797772	reference 244.8006813797211	passed
+seed 2	table3 col 2 Female se	ours 117.94273598131839	reference 117.9427359813171	passed
+seed 2	table3 col 2 N	ours 2291	reference 2291	passed
+seed 2	table3 col 3 Female coef	ours -122.57561300695194	reference -122.57561300696398	passed
+seed 2	table3 col 3 Female se	ours 7.848065410262066	reference 7.848065410262078	passed
+seed 2	table3 col 3 N	ours 2291	reference 2291	passed
+seed 2	table3 col 4 Female coef	ours 8.47119416818613	reference 8.471194168172822	passed
+seed 2	table3 col 4 Female se	ours 15.425216921824193	reference 15.425216921824092	passed
+seed 2	table3 col 4 N	ours 2291	reference 2291	passed
+seed 2	col 3 Female recovers the planted mean effect (3 se)	ours -122.57561300695194	reference -131.66666666666666	passed
+seed 2	col 4 Female x 18-24 recovers planted (4 se)	ours -268.2827124927989	reference -250	passed
+seed 2	col 4 Female x 25-34 recovers planted (4 se)	ours -272.7225030687126	reference -300	passed
+seed 2	col 4 Female x 35-44 recovers planted (4 se)	ours -142.08899521531276	reference -150	passed
+seed 2	col 4 Female x 45-54 recovers planted (4 se)	ours -114.1413512362542	reference -100	passed
+seed 2	col 4 Female x 55-64 recovers planted (4 se)	ours 11.329852952229214	reference 10	passed
+printed	printed Table 2: men over women > 0.20	ours 0.2762	reference over 0.20	passed
+printed	printed Table 2: women below men > 0.20	ours 0.2164	reference over 0.20	passed
+daily	daily rows stop the default run	ours stopped	reference stopped	passed
+planted	reach summed over daily rows	ours 1751726	lifetime 1344905	caught
+planted	unknown gender counted as women	12 checks failed	first: table2 female impressions 18-24	caught
+planted	one country dropped	27 checks failed	first: cells kept (male and female rows)	caught
+planted	mean instead of sum in Table 2	12 checks failed	first: table2 male impressions 18-24	caught
+planted	gap grouped by age, gender lost	1 checks failed	first: gap men over women, impressions	caught
+planted	Female indicator flipped	9 checks failed	first: table3 col 1 Female coef	caught
+planted	country key replaced by campaign start date	16 checks failed	first: cells kept (male and female rows)	caught
+planted	age group 55-64 merged into 65+	13 checks failed	first: table2 male impressions 55-64	caught
+planted	country fixed effects left out	9 checks failed	first: countries	caught
+switch	reach_zero_cells all_columns: one N in all six columns	ours [2237]	reference [2237]	passed
+ALL	passed

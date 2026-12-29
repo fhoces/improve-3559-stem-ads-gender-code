@@ -1,0 +1,3 @@
+file	public_address	date	sha256
+campaign_report.csv	not public: the authors' Facebook campaign reports for 191 countries (by country, age group and gender); not obtained	2026-12-28	none
+test/fake/campaign_report.csv	made up by test/make_fake.py (seed 1); not data of the study	2026-12-28	c35ed468568c09d104e88539258655d9bd86e77da3fa4f7de0ba9fe820799209

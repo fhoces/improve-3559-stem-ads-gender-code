@@ -1,0 +1,23 @@
+{
+  "input_file": "campaign_report.csv",
+  "country_pattern": "^STEM careers - (.+)$",
+  "age_groups": ["18-24", "25-34", "35-44", "45-54", "55-64", "65+"],
+  "omitted_age": "65+",
+  "measure_for_gap": "impressions",
+  "gap_base": "men_over_women",
+  "unknown_gender": "drop",
+  "fill_missing_cells": false,
+  "robust_se": "HC1",
+  "reach_over_days": "error",
+  "reach_zero_cells": "frequency_columns_only",
+  "_places": {
+    "measure_for_gap": "Table 2 (p. 13) is impressions; the sentence of p. 3 rests on it. Reach is the main measure from p. 15 on.",
+    "gap_base": "p. 3: 'shown to over 20% more men than women' read as (men - women) / women",
+    "unknown_gender": "Tables 2 and 3 have men and women only; the paper does not mention an unknown group",
+    "fill_missing_cells": "Table 3: N = 2291 against 191 countries x 12 groups = 2292",
+    "robust_se": "Table 3 note: 'Robust standard errors'; software not named",
+    "reach_over_days": "Table 1 is at the group-country level; reach cannot be summed over days",
+    "reach_zero_cells": "Table 3 prints N = 2291 in all six columns, frequency included; Table 1 (no N printed) has minimum 0 for impressions and reach and minimum 1 for frequency. 'frequency_columns_only' drops cells with reach 0 from columns 5 and 6 only; 'all_columns' uses one sample, the cells with reach above 0, in all six columns",
+    "country_pattern": "p. 10: a separate campaign for each of 191 countries"
+  }
+}
