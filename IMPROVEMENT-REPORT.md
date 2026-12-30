@@ -5,8 +5,8 @@
 | Study | Algorithmic Bias? An Empirical Study of Apparent Gender-Based Discrimination in the Display of STEM Career Ads |
 | Authors | Anja Lambrecht and Catherine Tucker, 2019 |
 | Version used | The authors' version of 9 March 2018 (LBS Research Online, https://lbsresearch.london.edu/id/eprint/967/); the journal version (Management Science 65(7), 2966-2981, https://doi.org/10.1287/mnsc.2018.3093) has the same Tables 2 and 3 |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code from the paper for Table 2 and Equation 1 (Table 3), tested on made-up files; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code from the paper for Table 2 and Equation 1 (Table 3), tested on made-up files; mark "our code, never run on the authors' data" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus, under the census project's improvement protocol |
 | Cost | 3.95 dollars at API list prices: 1.68 for the searches, the code and its checks and 2.27 for the second check and this repository |
